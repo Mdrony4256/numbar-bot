@@ -1,0 +1,6 @@
+asyncio
+logging
+python-telegram-bot
+pymongo
+dnspython
+requests
